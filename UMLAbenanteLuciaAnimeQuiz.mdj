@@ -701,7 +701,7 @@
 											"top": 501,
 											"width": 450.76953125,
 											"height": 13,
-											"text": "-serializer: JsonSerializer<Anime>",
+											"text": "-serializza: JsonSerializer<Anime>",
 											"horizontalAlignment": 0
 										}
 									],
@@ -737,7 +737,7 @@
 											"top": 524,
 											"width": 450.76953125,
 											"height": 13,
-											"text": "+LocalFileDataSource(percorsoFile: String, serializer: JsonSerializer<Anime>)",
+											"text": "+CaricaLocale(percorsoFile: String, serializer: JsonSerializer<Anime>)",
 											"horizontalAlignment": 0
 										},
 										{
@@ -755,7 +755,7 @@
 											"top": 539,
 											"width": 450.76953125,
 											"height": 13,
-											"text": "+recuperaDati(): List<Anime>",
+											"text": "+recuperaDati(tipo: TipoConfronto): List<Anime>",
 											"horizontalAlignment": 0
 										}
 									],
@@ -963,7 +963,7 @@
 											"top": 485,
 											"width": 439.22314453125,
 											"height": 13,
-											"text": "-serializer: JsonSerializer<Anime>",
+											"text": "-serializza: JsonSerializer<Anime>",
 											"horizontalAlignment": 0
 										}
 									],
@@ -999,7 +999,7 @@
 											"top": 508,
 											"width": 439.22314453125,
 											"height": 13,
-											"text": "+RestApiDataSource(endpointUrl: String, serializer: JsonSerializer<Anime>)",
+											"text": "+CaricaApi(endpointUrl: String, serializer: JsonSerializer<Anime>)",
 											"horizontalAlignment": 0
 										},
 										{
@@ -1017,7 +1017,7 @@
 											"top": 523,
 											"width": 439.22314453125,
 											"height": 13,
-											"text": "+recuperaDati(): List<Anime>",
+											"text": "+recuperaDati(tipo: TipoConfronto): List<Anime>",
 											"horizontalAlignment": 0
 										}
 									],
@@ -1129,7 +1129,7 @@
 											"parentStyle": true,
 											"left": 45,
 											"top": 1079,
-											"width": 214.5224609375,
+											"width": 223.9296875,
 											"height": 13,
 											"text": "SelezioneRandom"
 										},
@@ -1167,7 +1167,7 @@
 									"parentStyle": true,
 									"left": 40,
 									"top": 1072,
-									"width": 224.5224609375,
+									"width": 233.9296875,
 									"height": 25,
 									"stereotypeLabel": {
 										"$ref": "AAAAAAGiLkUu4GYi2t4="
@@ -1205,7 +1205,7 @@
 											"parentStyle": true,
 											"left": 45,
 											"top": 1102,
-											"width": 214.5224609375,
+											"width": 223.9296875,
 											"height": 13,
 											"text": "-random: Random",
 											"horizontalAlignment": 0
@@ -1223,7 +1223,7 @@
 											"parentStyle": true,
 											"left": 45,
 											"top": 1117,
-											"width": 214.5224609375,
+											"width": 223.9296875,
 											"height": 13,
 											"text": "-elementiDisponibili: List<A>",
 											"horizontalAlignment": 0
@@ -1233,7 +1233,7 @@
 									"parentStyle": true,
 									"left": 40,
 									"top": 1097,
-									"width": 224.5224609375,
+									"width": 233.9296875,
 									"height": 38
 								},
 								{
@@ -1259,9 +1259,9 @@
 											"parentStyle": true,
 											"left": 45,
 											"top": 1140,
-											"width": 214.5224609375,
+											"width": 223.9296875,
 											"height": 13,
-											"text": "+RandomSelector(elementi: List<A>)",
+											"text": "+SelezioneRandom(elementi: List<A>)",
 											"horizontalAlignment": 0
 										},
 										{
@@ -1277,7 +1277,7 @@
 											"parentStyle": true,
 											"left": 45,
 											"top": 1155,
-											"width": 214.5224609375,
+											"width": 223.9296875,
 											"height": 13,
 											"text": "+estraiCasuale(): A",
 											"horizontalAlignment": 0
@@ -1295,7 +1295,7 @@
 											"parentStyle": true,
 											"left": 45,
 											"top": 1170,
-											"width": 214.5224609375,
+											"width": 223.9296875,
 											"height": 13,
 											"text": "+estraiCoppiaCasuale(): List<A>",
 											"horizontalAlignment": 0
@@ -1313,7 +1313,7 @@
 											"parentStyle": true,
 											"left": 45,
 											"top": 1185,
-											"width": 214.5224609375,
+											"width": 223.9296875,
 											"height": 13,
 											"text": "+reset(elementi: List<A>): void",
 											"horizontalAlignment": 0
@@ -1323,7 +1323,7 @@
 									"parentStyle": true,
 									"left": 40,
 									"top": 1135,
-									"width": 224.5224609375,
+									"width": 233.9296875,
 									"height": 68
 								},
 								{
@@ -1366,7 +1366,7 @@
 							"containerChangeable": true,
 							"left": 40,
 							"top": 1072,
-							"width": 223.5224609375,
+							"width": 232.9296875,
 							"height": 160,
 							"nameCompartment": {
 								"$ref": "AAAAAAGiLkUu4GYhuyA="
@@ -1541,7 +1541,7 @@
 											"top": 772,
 											"width": 252.1259765625,
 											"height": 13,
-											"text": "-selettore: RandomSelector<Item>",
+											"text": "-selettore: RandomSelector<Anime>",
 											"horizontalAlignment": 0
 										},
 										{
@@ -1579,6 +1579,42 @@
 											"height": 13,
 											"text": "-vite: int",
 											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "AAAAAAGiMKiQ8luZWbA=",
+											"_parent": {
+												"$ref": "AAAAAAGiLkYjf2ZRHrE="
+											},
+											"model": {
+												"$ref": "AAAAAAGiMKiQ2luWYL0="
+											},
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 45,
+											"top": 817,
+											"width": 252.1259765625,
+											"height": 13,
+											"text": "-roundAttuale: int",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "AAAAAAGiMKmB6Vuhb0o=",
+											"_parent": {
+												"$ref": "AAAAAAGiLkYjf2ZRHrE="
+											},
+											"model": {
+												"$ref": "AAAAAAGiMKmB4lueS+8="
+											},
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 45,
+											"top": 832,
+											"width": 252.1259765625,
+											"height": 13,
+											"text": "-maxRound: int",
+											"horizontalAlignment": 0
 										}
 									],
 									"font": "Arial;13;0",
@@ -1586,7 +1622,7 @@
 									"left": 40,
 									"top": 737,
 									"width": 262.1259765625,
-									"height": 83
+									"height": 113
 								},
 								{
 									"_type": "UMLOperationCompartmentView",
@@ -1610,10 +1646,10 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 45,
-											"top": 825,
+											"top": 855,
 											"width": 252.1259765625,
 											"height": 13,
-											"text": "+BattleEngine(dataSource: DataSource)",
+											"text": "+Sfida(dataSource: DataSource)",
 											"horizontalAlignment": 0
 										},
 										{
@@ -1628,7 +1664,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 45,
-											"top": 840,
+											"top": 870,
 											"width": 252.1259765625,
 											"height": 13,
 											"text": "+eseguiSfida(sceltaUtente: String): boolean",
@@ -1646,7 +1682,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 45,
-											"top": 855,
+											"top": 885,
 											"width": 252.1259765625,
 											"height": 13,
 											"text": "+avviaNuovaPartita(): void",
@@ -1664,7 +1700,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 45,
-											"top": 870,
+											"top": 900,
 											"width": 252.1259765625,
 											"height": 13,
 											"text": "-preparaProssimoTurno(): void",
@@ -1682,7 +1718,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 45,
-											"top": 885,
+											"top": 915,
 											"width": 252.1259765625,
 											"height": 13,
 											"text": "+isPartitaFinita(): boolean",
@@ -1700,7 +1736,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 45,
-											"top": 900,
+											"top": 930,
 											"width": 252.1259765625,
 											"height": 13,
 											"text": "+getSfidanteA(): Anime",
@@ -1718,7 +1754,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 45,
-											"top": 915,
+											"top": 945,
 											"width": 252.1259765625,
 											"height": 13,
 											"text": "+getSfidanteB(): Anime",
@@ -1736,7 +1772,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 45,
-											"top": 930,
+											"top": 960,
 											"width": 252.1259765625,
 											"height": 13,
 											"text": "+getPunteggio(): int",
@@ -1746,7 +1782,7 @@
 									"font": "Arial;13;0",
 									"parentStyle": true,
 									"left": 40,
-									"top": 820,
+									"top": 850,
 									"width": 262.1259765625,
 									"height": 128
 								},
@@ -1791,7 +1827,7 @@
 							"left": 40,
 							"top": 712,
 							"width": 261.1259765625,
-							"height": 264,
+							"height": 266,
 							"nameCompartment": {
 								"$ref": "AAAAAAGiLkYjf2ZMI90="
 							},
@@ -2276,7 +2312,7 @@
 							"top": 824,
 							"width": 928,
 							"height": 160,
-							"text": " BattleEngine: Carica i dati tramite DataSource e inizializza RandomSelector.\n\n avviaNuovaPartita(): Azzera punteggio, imposta le vite ed estrae i primi due sfidanti.\n\n eseguiSfida(: Confronta sfidanteA e sfidanteB in base alla scelta del giocatore (es. \"HIGHER\" o \"LOWER\"), aggiorna punteggio o vite e ritorna true se il giocatore ha vinto il turno.\n\n preparaProssimoTurno(): Promuove sfidanteB a sfidanteA ed estrae un nuovo sfidanteB tramite selettore.\n\nisPartitaFinita():  Restituisce true se vite <= 0 o se sono finiti gli elementi.\n\n getSfidanteA(): Restituisce l'elemento noto.\n\ngetSfidanteB(): Restituisce l'elemento da indovinare.\n\n getPunteggio(): Restituisce il punteggio attuale."
+							"text": " BattleEngine: Carica i dati tramite DataSource e inizializza RandomSelector.\n\n avviaNuovaPartita(): Azzera punteggio, imposta le vite ed estrae i primi due sfidanti.\n\n eseguiSfida(: Confronta sfidanteA e sfidanteB in base alla scelta del giocatore (es. \"HIGHER\" o \"LOWER\"), aggiorna punteggio o vite e ritorna true se il giocatore ha vinto il turno.\n\n preparaProssimoTurno(): Promuove sfidanteB a sfidanteA ed estrae un nuovo sfidanteB tramite selettore.\n\nisPartitaFinita():  Restituisce true se vite <= 0 || roundAttuale >= maxRound.\n\n getSfidanteA(): Restituisce l'elemento noto.\n\ngetSfidanteB(): Restituisce l'elemento da indovinare.\n\n getPunteggio(): Restituisce il punteggio attuale."
 						},
 						{
 							"_type": "UMLTextView",
@@ -2291,6 +2327,286 @@
 							"width": 552,
 							"height": 93,
 							"text": "- sfidanteA:  Primo animei\n\n- sfidanteB:  Secondo anime\n\n- selettore: RandomSelector Componente per pescare i nuovi sfidanti.\n\n- punteggio:Punti accumulati nella partita corrente.\n\n- vite: Tentativi rimasti "
+						},
+						{
+							"_type": "UMLEnumerationView",
+							"_id": "AAAAAAGiMK8SRVupZMQ=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"model": {
+								"$ref": "AAAAAAGiMK8SRFunnxs="
+							},
+							"subViews": [
+								{
+									"_type": "UMLNameCompartmentView",
+									"_id": "AAAAAAGiMK8SRVuqSRY=",
+									"_parent": {
+										"$ref": "AAAAAAGiMK8SRVupZMQ="
+									},
+									"model": {
+										"$ref": "AAAAAAGiMK8SRFunnxs="
+									},
+									"subViews": [
+										{
+											"_type": "LabelView",
+											"_id": "AAAAAAGiMK8SRVursgI=",
+											"_parent": {
+												"$ref": "AAAAAAGiMK8SRVuqSRY="
+											},
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 821,
+											"top": 45,
+											"width": 175,
+											"height": 13,
+											"text": "«enumeration»"
+										},
+										{
+											"_type": "LabelView",
+											"_id": "AAAAAAGiMK8SRVusS1g=",
+											"_parent": {
+												"$ref": "AAAAAAGiMK8SRVuqSRY="
+											},
+											"font": "Arial;13;1",
+											"parentStyle": true,
+											"left": 821,
+											"top": 60,
+											"width": 175,
+											"height": 13,
+											"text": "TipoConfronto"
+										},
+										{
+											"_type": "LabelView",
+											"_id": "AAAAAAGiMK8SRVutlQw=",
+											"_parent": {
+												"$ref": "AAAAAAGiMK8SRVuqSRY="
+											},
+											"visible": false,
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": -160,
+											"top": -224,
+											"width": 73.67724609375,
+											"height": 13,
+											"text": "(from Model)"
+										},
+										{
+											"_type": "LabelView",
+											"_id": "AAAAAAGiMK8SRVuuafM=",
+											"_parent": {
+												"$ref": "AAAAAAGiMK8SRVuqSRY="
+											},
+											"visible": false,
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": -160,
+											"top": -224,
+											"height": 13,
+											"horizontalAlignment": 1
+										}
+									],
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 816,
+									"top": 40,
+									"width": 185,
+									"height": 38,
+									"stereotypeLabel": {
+										"$ref": "AAAAAAGiMK8SRVursgI="
+									},
+									"nameLabel": {
+										"$ref": "AAAAAAGiMK8SRVusS1g="
+									},
+									"namespaceLabel": {
+										"$ref": "AAAAAAGiMK8SRVutlQw="
+									},
+									"propertyLabel": {
+										"$ref": "AAAAAAGiMK8SRVuuafM="
+									}
+								},
+								{
+									"_type": "UMLAttributeCompartmentView",
+									"_id": "AAAAAAGiMK8SRVuv25c=",
+									"_parent": {
+										"$ref": "AAAAAAGiMK8SRVupZMQ="
+									},
+									"model": {
+										"$ref": "AAAAAAGiMK8SRFunnxs="
+									},
+									"visible": false,
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": -80,
+									"top": -112,
+									"width": 10,
+									"height": 10
+								},
+								{
+									"_type": "UMLOperationCompartmentView",
+									"_id": "AAAAAAGiMK8SRVuwnXo=",
+									"_parent": {
+										"$ref": "AAAAAAGiMK8SRVupZMQ="
+									},
+									"model": {
+										"$ref": "AAAAAAGiMK8SRFunnxs="
+									},
+									"visible": false,
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": -80,
+									"top": -112,
+									"width": 10,
+									"height": 10
+								},
+								{
+									"_type": "UMLReceptionCompartmentView",
+									"_id": "AAAAAAGiMK8SRVuxRT8=",
+									"_parent": {
+										"$ref": "AAAAAAGiMK8SRVupZMQ="
+									},
+									"model": {
+										"$ref": "AAAAAAGiMK8SRFunnxs="
+									},
+									"visible": false,
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": -80,
+									"top": -112,
+									"width": 10,
+									"height": 10
+								},
+								{
+									"_type": "UMLTemplateParameterCompartmentView",
+									"_id": "AAAAAAGiMK8SRVuyHZM=",
+									"_parent": {
+										"$ref": "AAAAAAGiMK8SRVupZMQ="
+									},
+									"model": {
+										"$ref": "AAAAAAGiMK8SRFunnxs="
+									},
+									"visible": false,
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": -80,
+									"top": -112,
+									"width": 10,
+									"height": 10
+								},
+								{
+									"_type": "UMLEnumerationLiteralCompartmentView",
+									"_id": "AAAAAAGiMK8SRVuzDio=",
+									"_parent": {
+										"$ref": "AAAAAAGiMK8SRVupZMQ="
+									},
+									"model": {
+										"$ref": "AAAAAAGiMK8SRFunnxs="
+									},
+									"subViews": [
+										{
+											"_type": "UMLEnumerationLiteralView",
+											"_id": "AAAAAAGiMK+CdFvY6mg=",
+											"_parent": {
+												"$ref": "AAAAAAGiMK8SRVuzDio="
+											},
+											"model": {
+												"$ref": "AAAAAAGiMK+CZFvVoJA="
+											},
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 821,
+											"top": 83,
+											"width": 175,
+											"height": 13,
+											"text": "PUNTEGGIO",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLEnumerationLiteralView",
+											"_id": "AAAAAAGiMK/ANlvee1o=",
+											"_parent": {
+												"$ref": "AAAAAAGiMK8SRVuzDio="
+											},
+											"model": {
+												"$ref": "AAAAAAGiMK/AKlvbx3g="
+											},
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 821,
+											"top": 98,
+											"width": 175,
+											"height": 13,
+											"text": "EPISODIO",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLEnumerationLiteralView",
+											"_id": "AAAAAAGiMK/DGFvklMM=",
+											"_parent": {
+												"$ref": "AAAAAAGiMK8SRVuzDio="
+											},
+											"model": {
+												"$ref": "AAAAAAGiMK/DClvhONY="
+											},
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 821,
+											"top": 113,
+											"width": 175,
+											"height": 13,
+											"text": "ANNO",
+											"horizontalAlignment": 0
+										}
+									],
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 816,
+									"top": 78,
+									"width": 185,
+									"height": 53
+								}
+							],
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"containerChangeable": true,
+							"left": 816,
+							"top": 40,
+							"width": 184,
+							"height": 160,
+							"nameCompartment": {
+								"$ref": "AAAAAAGiMK8SRVuqSRY="
+							},
+							"suppressAttributes": true,
+							"suppressOperations": true,
+							"attributeCompartment": {
+								"$ref": "AAAAAAGiMK8SRVuv25c="
+							},
+							"operationCompartment": {
+								"$ref": "AAAAAAGiMK8SRVuwnXo="
+							},
+							"receptionCompartment": {
+								"$ref": "AAAAAAGiMK8SRVuxRT8="
+							},
+							"templateParameterCompartment": {
+								"$ref": "AAAAAAGiMK8SRVuyHZM="
+							},
+							"enumerationLiteralCompartment": {
+								"$ref": "AAAAAAGiMK8SRVuzDio="
+							}
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "AAAAAAGiMLEe5lvrVKo=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 1040,
+							"top": 72,
+							"width": 184,
+							"height": 90,
+							"text": "Limita le scelte a quelle valide. Garantisce che in quel punto del codice possano arrivare solo ed esclusivamente le 3 opzioni scelte"
 						}
 					]
 				},
@@ -2518,7 +2834,7 @@
 							"_parent": {
 								"$ref": "AAAAAAGiLkSCx2XIKCI="
 							},
-							"name": "serializer",
+							"name": "serializza",
 							"visibility": "private",
 							"type": "JsonSerializer<Anime>"
 						}
@@ -2530,7 +2846,7 @@
 							"_parent": {
 								"$ref": "AAAAAAGiLkSCx2XIKCI="
 							},
-							"name": "LocalFileDataSource",
+							"name": "CaricaLocale",
 							"parameters": [
 								{
 									"_type": "UMLParameter",
@@ -2568,6 +2884,17 @@
 									},
 									"type": "List<Anime>",
 									"direction": "return"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGiMLKF1Fv2peY=",
+									"_parent": {
+										"$ref": "AAAAAAGiLkqn4mcCSr8="
+									},
+									"name": "tipo",
+									"type": {
+										"$ref": "AAAAAAGiMK8SRFunnxs="
+									}
 								}
 							]
 						}
@@ -2597,7 +2924,7 @@
 							"_parent": {
 								"$ref": "AAAAAAGiLkTi2GX05Cs="
 							},
-							"name": "serializer",
+							"name": "serializza",
 							"visibility": "private",
 							"type": "JsonSerializer<Anime>"
 						}
@@ -2609,7 +2936,7 @@
 							"_parent": {
 								"$ref": "AAAAAAGiLkTi2GX05Cs="
 							},
-							"name": "RestApiDataSource",
+							"name": "CaricaApi",
 							"parameters": [
 								{
 									"_type": "UMLParameter",
@@ -2647,6 +2974,17 @@
 									},
 									"type": "List<Anime>",
 									"direction": "return"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGiMLLzqlv5niA=",
+									"_parent": {
+										"$ref": "AAAAAAGiLktQ7WcuzDA="
+									},
+									"name": "tipo",
+									"type": {
+										"$ref": "AAAAAAGiMK8SRFunnxs="
+									}
 								}
 							]
 						}
@@ -2688,7 +3026,7 @@
 							"_parent": {
 								"$ref": "AAAAAAGiLkUu4GYeDRg="
 							},
-							"name": "RandomSelector",
+							"name": "SelezioneRandom",
 							"parameters": [
 								{
 									"_type": "UMLParameter",
@@ -2809,7 +3147,7 @@
 							},
 							"name": "selettore",
 							"visibility": "private",
-							"type": "RandomSelector<Item>"
+							"type": "RandomSelector<Anime>"
 						},
 						{
 							"_type": "UMLAttribute",
@@ -2830,6 +3168,26 @@
 							"name": "vite",
 							"visibility": "private",
 							"type": "int"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "AAAAAAGiMKiQ2luWYL0=",
+							"_parent": {
+								"$ref": "AAAAAAGiLkYjfmZJizM="
+							},
+							"name": "roundAttuale",
+							"visibility": "private",
+							"type": "int"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "AAAAAAGiMKmB4lueS+8=",
+							"_parent": {
+								"$ref": "AAAAAAGiLkYjfmZJizM="
+							},
+							"name": "maxRound",
+							"visibility": "private",
+							"type": "int"
 						}
 					],
 					"operations": [
@@ -2839,7 +3197,7 @@
 							"_parent": {
 								"$ref": "AAAAAAGiLkYjfmZJizM="
 							},
-							"name": "BattleEngine",
+							"name": "Sfida",
 							"parameters": [
 								{
 									"_type": "UMLParameter",
@@ -3024,6 +3382,40 @@
 						"$ref": "AAAAAAFF+qBWK6M3Z8Y="
 					},
 					"name": "SourceDati"
+				},
+				{
+					"_type": "UMLEnumeration",
+					"_id": "AAAAAAGiMK8SRFunnxs=",
+					"_parent": {
+						"$ref": "AAAAAAFF+qBWK6M3Z8Y="
+					},
+					"name": "TipoConfronto",
+					"literals": [
+						{
+							"_type": "UMLEnumerationLiteral",
+							"_id": "AAAAAAGiMK+CZFvVoJA=",
+							"_parent": {
+								"$ref": "AAAAAAGiMK8SRFunnxs="
+							},
+							"name": "PUNTEGGIO"
+						},
+						{
+							"_type": "UMLEnumerationLiteral",
+							"_id": "AAAAAAGiMK/AKlvbx3g=",
+							"_parent": {
+								"$ref": "AAAAAAGiMK8SRFunnxs="
+							},
+							"name": "EPISODIO"
+						},
+						{
+							"_type": "UMLEnumerationLiteral",
+							"_id": "AAAAAAGiMK/DClvhONY=",
+							"_parent": {
+								"$ref": "AAAAAAGiMK8SRFunnxs="
+							},
+							"name": "ANNO"
+						}
+					]
 				}
 			]
 		}
