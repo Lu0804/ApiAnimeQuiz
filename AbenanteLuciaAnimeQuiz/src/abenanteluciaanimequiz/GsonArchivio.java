@@ -3,7 +3,6 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Interface.java to edit this template
  */
 package abenanteluciaanimequiz;
-import com.google.gson.Gson;
 import java.util.*;
 /**
  *
