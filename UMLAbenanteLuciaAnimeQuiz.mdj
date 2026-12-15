@@ -128,24 +128,6 @@
 									"subViews": [
 										{
 											"_type": "UMLAttributeView",
-											"_id": "AAAAAAGiLkgYwGarIxI=",
-											"_parent": {
-												"$ref": "AAAAAAGiLjNgTmTy+2M="
-											},
-											"model": {
-												"$ref": "AAAAAAGiLkgYsmaoh1Q="
-											},
-											"font": "Arial;13;0",
-											"parentStyle": true,
-											"left": 37,
-											"top": 70,
-											"width": 413.9658203125,
-											"height": 13,
-											"text": "-id: int",
-											"horizontalAlignment": 0
-										},
-										{
-											"_type": "UMLAttributeView",
 											"_id": "AAAAAAGiLkg2umaxRIY=",
 											"_parent": {
 												"$ref": "AAAAAAGiLjNgTmTy+2M="
@@ -156,7 +138,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 37,
-											"top": 85,
+											"top": 70,
 											"width": 413.9658203125,
 											"height": 13,
 											"text": "-nome: String",
@@ -174,28 +156,10 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 37,
-											"top": 100,
+											"top": 85,
 											"width": 413.9658203125,
 											"height": 13,
 											"text": "-valoreConfronto: double",
-											"horizontalAlignment": 0
-										},
-										{
-											"_type": "UMLAttributeView",
-											"_id": "AAAAAAGiLkhRPWbChrk=",
-											"_parent": {
-												"$ref": "AAAAAAGiLjNgTmTy+2M="
-											},
-											"model": {
-												"$ref": "AAAAAAGiLkhROGa/xOM="
-											},
-											"font": "Arial;13;0",
-											"parentStyle": true,
-											"left": 37,
-											"top": 115,
-											"width": 413.9658203125,
-											"height": 13,
-											"text": "-categoria: String",
 											"horizontalAlignment": 0
 										}
 									],
@@ -204,7 +168,7 @@
 									"left": 32,
 									"top": 65,
 									"width": 423.9658203125,
-									"height": 68
+									"height": 38
 								},
 								{
 									"_type": "UMLOperationCompartmentView",
@@ -228,7 +192,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 37,
-											"top": 138,
+											"top": 108,
 											"width": 413.9658203125,
 											"height": 13,
 											"text": "+Anime(id: int, nome: String, valoreConfronto: double, categoria: String)",
@@ -246,7 +210,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 37,
-											"top": 153,
+											"top": 123,
 											"width": 413.9658203125,
 											"height": 13,
 											"text": "+G&S()",
@@ -256,7 +220,7 @@
 									"font": "Arial;13;0",
 									"parentStyle": true,
 									"left": 32,
-									"top": 133,
+									"top": 103,
 									"width": 423.9658203125,
 									"height": 38
 								},
@@ -363,7 +327,7 @@
 											"top": 263,
 											"width": 230.41064453125,
 											"height": 13,
-											"text": "GsonAnimeSerializzazzione"
+											"text": "GsonAnime"
 										},
 										{
 											"_type": "LabelView",
@@ -2238,11 +2202,11 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 472,
+							"left": 464,
 							"top": 72,
 							"width": 313,
 							"height": 107,
-							"text": "- id: Identificativo univoco dell'elemento.\n\n- nome:Nome o titolo mostrato al giocatore.\n\n- valoreConfronto: Il dato numerico su cui si basa la sfida (es. punteggio, episodi, anno).\n\n- categoria: Eventuale genere o descrizione aggiuntiva."
+							"text": "- id: Identificativo univoco dell'elemento.\n\n- nome:Nome o titolo mostrato al giocatore.\n\n- valoreConfronto: Il dato numerico su cui si basa la sfida (es. punteggio, episodi, anno).\n\n- genere: Eventuale genere o descrizione aggiuntiva."
 						},
 						{
 							"_type": "UMLTextView",
@@ -2607,6 +2571,20 @@
 							"width": 184,
 							"height": 90,
 							"text": "Limita le scelte a quelle valide. Garantisce che in quel punto del codice possano arrivare solo ed esclusivamente le 3 opzioni scelte"
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "AAAAAAGieOJk7qarfws=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 160,
+							"top": 1394,
+							"width": 821.98583984375,
+							"height": 25,
+							"text": "https://docs.api.jikan.moe/#/seasons/getseasonupcoming#seasons/getseasonupcoming/t=response&c=200&path=pagination/has_next_page"
 						}
 					]
 				},
@@ -2618,16 +2596,6 @@
 					},
 					"name": "Anime",
 					"attributes": [
-						{
-							"_type": "UMLAttribute",
-							"_id": "AAAAAAGiLkgYsmaoh1Q=",
-							"_parent": {
-								"$ref": "AAAAAAGiLjNgS2Tqx6c="
-							},
-							"name": "id",
-							"visibility": "private",
-							"type": "int"
-						},
 						{
 							"_type": "UMLAttribute",
 							"_id": "AAAAAAGiLkg2tWauAx0=",
@@ -2647,16 +2615,6 @@
 							"name": "valoreConfronto",
 							"visibility": "private",
 							"type": "double"
-						},
-						{
-							"_type": "UMLAttribute",
-							"_id": "AAAAAAGiLkhROGa/xOM=",
-							"_parent": {
-								"$ref": "AAAAAAGiLjNgS2Tqx6c="
-							},
-							"name": "categoria",
-							"visibility": "private",
-							"type": "String"
 						}
 					],
 					"operations": [
@@ -2722,7 +2680,7 @@
 					"_parent": {
 						"$ref": "AAAAAAFF+qBWK6M3Z8Y="
 					},
-					"name": "GsonAnimeSerializzazzione",
+					"name": "GsonAnime",
 					"attributes": [
 						{
 							"_type": "UMLAttribute",
