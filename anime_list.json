@@ -1,0 +1,124 @@
+{
+  "anime": [
+    {
+      "titolo": "Fullmetal Alchemist: Brotherhood",
+      "anno": 2009,
+      "punteggio": 9.1,
+      "numero_episodi": 64
+    },
+    {
+      "titolo": "Frieren: Beyond Journey's End",
+      "anno": 2023,
+      "punteggio": 9.33,
+      "numero_episodi": 28
+    },
+    {
+      "titolo": "Steins;Gate",
+      "anno": 2011,
+      "punteggio": 9.07,
+      "numero_episodi": 24
+    },
+    {
+      "titolo": "Attack on Titan Season 3 Part 2",
+      "anno": 2019,
+      "punteggio": 9.05,
+      "numero_episodi": 10
+    },
+    {
+      "titolo": "Hunter x Hunter (2011)",
+      "anno": 2011,
+      "punteggio": 9.04,
+      "numero_episodi": 148
+    },
+    {
+      "titolo": "Gintama°",
+      "anno": 2015,
+      "punteggio": 9.06,
+      "numero_episodi": 51
+    },
+    {
+      "titolo": "Legend of the Galactic Heroes",
+      "anno": 1988,
+      "punteggio": 9.02,
+      "numero_episodi": 110
+    },
+    {
+      "titolo": "Bleach: Thousand-Year Blood War",
+      "anno": 2022,
+      "punteggio": 9.0,
+      "numero_episodi": 13
+    },
+    {
+      "titolo": "Kaguya-sama: Love is War - Ultra Romantic",
+      "anno": 2022,
+      "punteggio": 9.0,
+      "numero_episodi": 13
+    },
+    {
+      "titolo": "Monster",
+      "anno": 2004,
+      "punteggio": 8.88,
+      "numero_episodi": 74
+    },
+    {
+      "titolo": "Death Note",
+      "anno": 2006,
+      "punteggio": 8.62,
+      "numero_episodi": 37
+    },
+    {
+      "titolo": "Cowboy Bebop",
+      "anno": 1998,
+      "punteggio": 8.75,
+      "numero_episodi": 26
+    },
+    {
+      "titolo": "Vinland Saga",
+      "anno": 2019,
+      "punteggio": 8.76,
+      "numero_episodi": 24
+    },
+    {
+      "titolo": "Code Geass: Lelouch of the Rebellion",
+      "anno": 2006,
+      "punteggio": 8.7,
+      "numero_episodi": 25
+    },
+    {
+      "titolo": "Mob Psycho 100 II",
+      "anno": 2019,
+      "punteggio": 8.8,
+      "numero_episodi": 13
+    },
+    {
+      "titolo": "Jujutsu Kaisen",
+      "anno": 2020,
+      "punteggio": 8.6,
+      "numero_episodi": 24
+    },
+    {
+      "titolo": "Demon Slayer: Kimetsu no Yaiba",
+      "anno": 2019,
+      "punteggio": 8.46,
+      "numero_episodi": 26
+    },
+    {
+      "titolo": "Neon Genesis Evangelion",
+      "anno": 1995,
+      "punteggio": 8.35,
+      "numero_episodi": 26
+    },
+    {
+      "titolo": "Haikyuu!!",
+      "anno": 2014,
+      "punteggio": 8.44,
+      "numero_episodi": 25
+    },
+    {
+      "titolo": "Chainsaw Man",
+      "anno": 2022,
+      "punteggio": 8.48,
+      "numero_episodi": 12
+    }
+  ]
+}
